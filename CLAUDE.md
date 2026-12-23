@@ -27,8 +27,10 @@ If you accidentally commit a doc, stop immediately and tell R — do not push.
 
 Every commit must carry:
 ```
-Co-Authored-By: Digger (Claude Opus 5.5) <noreply@anthropic.com>
+Co-Authored-By: Digger (Claude <model>) <noreply@anthropic.com>
 ```
+
+The trailer names the model that made the commit. Use the line given in the prompt.
 
 ## Plan Mode
 
